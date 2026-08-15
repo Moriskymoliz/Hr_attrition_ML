@@ -49,8 +49,6 @@ The project includes an interactive dashboard with the following views:
 - **Predict New Employee** — score a new/hypothetical employee's attrition risk
 - **AI Assistant** — natural-language querying of the model and results
 
-[Add a screenshot or GIF of the dashboard here for visual impact]
-
 ## Repository Structure
 
 ```
@@ -86,13 +84,6 @@ shiny::runApp("app.R")
 install.packages(c("tidyverse", "caret", "randomForest", "xgboost", "pROC",
                     "corrplot", "reshape2", "shiny", "shinydashboard", "plotly", "DT"))
 ```
-
-## Next Steps
-
-- [ ] Fix the model filename mismatch between `attrition.R` and `app.R` (see Known Issue above)
-- [ ] Add a live/hosted demo link for the dashboard
-- [ ] Expand the AI Assistant's query coverage beyond rule-based matching
-- [ ] Add automated retraining as new HR data comes in
 
 ## Author
 
